@@ -9,5 +9,5 @@
 Зайдите на сервер и выполните команду под пользователем `root`:
 
 ```bash
-bash <(curl -sSL <https://raw.githubusercontent.com/kenguroot/helloroot/main/setup.sh>)
+bash <(curl -sSL https://raw.githubusercontent.com/kenguroot/helloroot/main/setup.sh)
 ```
