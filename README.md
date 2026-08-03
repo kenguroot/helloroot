@@ -36,3 +36,9 @@
 ```bash
 bash <(curl -sSL https://raw.githubusercontent.com/kenguroot/helloroot/main/setup.sh)
 ```
+---
+## ☕ Поддержать проект
+
+Если скрипт сэкономил вам время и оказался полезен, вы можете поддержать автора:
+
+[Поддержать на Boosty](https://boosty.to/kenguroot/)
