@@ -34,10 +34,10 @@
 Зайдите на сервер и выполните команду под пользователем `root`:
 
 ```bash
-bash <(curl -sSL https://raw.githubusercontent.com/kenguroot/helloroot/main/setup.sh)
+bash -c "$(curl -fsSL https://raw.githubusercontent.com/kenguroot/helloroot/main/setup.sh)"
 ```
 ---
-## ☕ Поддержать проект
+## ☕ Поддержка
 
 Если скрипт сэкономил вам время и оказался полезен, вы можете поддержать автора:
 
