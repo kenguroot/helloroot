@@ -189,7 +189,7 @@ echo -e "\n${BLUE}${BOLD}=== [5/5] Конфигурация SSH, UFW и сете
 # Удаляем старые файлы предыдущих версий (если они были созданы)
 rm -f /etc/ssh/sshd_config.d/custom_port.conf
 rm -f /etc/ssh/sshd_config.d/disable_password.conf
-rm -f /etc/ssh/sshd_config.d/00-goroot.conf
+rm -f /etc/ssh/sshd_config.d/00-helloroot.conf
 
 # Создаем единый приоритетный файл 00-helloroot.conf
 cat <<EOF > /etc/ssh/sshd_config.d/00-helloroot.conf
